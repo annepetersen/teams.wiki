@@ -75,7 +75,7 @@ Research plan?
 Mural space for project (so all mural exercises are in one place)
 Roles 
 
-**How do you define your role? **
+**How do you define your role?**
 
 Name
  
