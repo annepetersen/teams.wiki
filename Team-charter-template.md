@@ -112,7 +112,8 @@ Name
  
 
 
-**How do we want to give and receive feedback?  **
+**How do we want to give and receive feedback?** 
+
 Do we want formal or informal mechanisms?  How often and when do we want to give and receive feedback? e.g. speedbacks, quarterly, how?
 
 
